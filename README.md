@@ -1,15 +1,18 @@
 # Oğuz Kerem YILDIZ
 
-I study Computer Engineering at **Özyeğin University** and have been working on NLP projects at [**Starlang Software**](https://github.com/StarlangSoftware) since 2019.
+I study Computer Engineering at **Özyeğin University** and have been working on NLP projects at [**Starlang Software**](https://github.com/StarlangSoftware) since 2019. There I contribute to open-source libraries in Java, C++ and C# across a wide range of natural language processing tasks, including dependency and constituency parsing, morphological disambiguation, sentiment analysis, English–Turkish translation, data annotation and classification, as well as the math and neural network libraries behind them.
 
-**Research interests:** Natural Language Processing · Machine Learning · Combinatory Categorial Grammar (CCG) · Parsing
+My research focuses on natural language processing and machine learning. My work has been published at conferences including CoNLL, LREC, RANLP and the Global Wordnet Conference.
+
+**Research interests:** Natural Language Processing · Machine Learning · Deep Learning
 
 ### What I work on
 
 | Area | Projects |
 | --- | --- |
-| **Syntax & parsing** | [CCG](https://github.com/StarlangSoftware/CCG) for Turkish · [StructureConverter](https://github.com/StarlangSoftware/StructureConverter) for phrase-to-dependency and constituency-to-phrase conversion |
-| **Deep learning** | [ComputationalGraph](https://github.com/StarlangSoftware/ComputationalGraph) for neural network training · [SequenceProcessing](https://github.com/StarlangSoftware/SequenceProcessing) with RNN, LSTM, GRU and Transformer |
+| **Research** | [CCG](https://github.com/StarlangSoftware/CCG) for Turkish · [StructureConverter](https://github.com/StarlangSoftware/StructureConverter) ([C#](https://github.com/StarlangSoftware/StructureConverter-CS)) for phrase-to-dependency and constituency-to-phrase conversion |
+| **Machine learning** | [ComputationalGraph](https://github.com/StarlangSoftware/ComputationalGraph) ([C++](https://github.com/StarlangSoftware/ComputationalGraph-CPP), [C#](https://github.com/StarlangSoftware/ComputationalGraph-CS)) for neural network training · [SequenceProcessing](https://github.com/StarlangSoftware/SequenceProcessing) ([C#](https://github.com/StarlangSoftware/SequenceProcessing-CS)) with RNN, LSTM, GRU and Transformer · [Classification](https://github.com/StarlangSoftware/Classification) ([C++](https://github.com/StarlangSoftware/Classification-CPP)) · [Math](https://github.com/StarlangSoftware/Math) ([C++](https://github.com/StarlangSoftware/Math-CPP)) |
+| **NLP applications** | [SentimentAnalysis](https://github.com/StarlangSoftware/SentimentAnalysis) ([C++](https://github.com/StarlangSoftware/SentimentAnalysis-CPP), [C#](https://github.com/StarlangSoftware/SentimentAnalysis-CS)) · [EnglishTurkishTranslation](https://github.com/StarlangSoftware/EnglishTurkishTranslation) · [TurkishMorphologicalDisambiguation](https://github.com/StarlangSoftware/TurkishMorphologicalDisambiguation) |
 | **Algorithms & data structures** | [Arcueid](https://github.com/oguzkeremyildiz/Arcueid): van Emde Boas trees, suffix trees, Fibonacci heaps and more |
 
 ### Languages
@@ -17,6 +20,7 @@ I study Computer Engineering at **Özyeğin University** and have been working o
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 ### Find me
 
